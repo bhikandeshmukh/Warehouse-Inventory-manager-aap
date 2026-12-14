@@ -1,19 +1,19 @@
-<div align="center">
+<p align="center"><img src="assets/header.svg" width="100%" alt="Warehouse Inventory Manager — A native Android warehouse-inventory app — barcode scanning, offline-first storage and Supabase sync for inward, transfer and outward stock movements." /></p>
 
-# 🏭 Warehouse Inventory Manager
+<div align="center">
 
 **A native Android warehouse-inventory app — barcode scanning, offline-first storage and Supabase sync for inward, transfer and outward stock movements.**
 
 <br/>
 
-<img src="https://img.shields.io/badge/Android-1e293b?style=for-the-badge&logo=android&logoColor=38bdf8" alt="Android" />
-<img src="https://img.shields.io/badge/Kotlin-1e293b?style=for-the-badge&logo=kotlin&logoColor=38bdf8" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Compose-1e293b?style=for-the-badge&logo=jetpackcompose&logoColor=38bdf8" alt="Jetpack Compose" />
-<img src="https://img.shields.io/badge/Supabase-1e293b?style=for-the-badge&logo=supabase&logoColor=38bdf8" alt="Supabase" />
+<img src="https://img.shields.io/badge/Android-ea580c?style=for-the-badge&logo=android&logoColor=fff7ed" alt="Android" />
+<img src="https://img.shields.io/badge/Kotlin-ea580c?style=for-the-badge&logo=kotlin&logoColor=fff7ed" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Compose-ea580c?style=for-the-badge&logo=jetpackcompose&logoColor=fff7ed" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/Supabase-ea580c?style=for-the-badge&logo=supabase&logoColor=fff7ed" alt="Supabase" />
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## ✨ Overview
 
@@ -37,22 +37,12 @@ The repository methods these screens call are already implemented as single tran
 
 ---
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,supabase&theme=dark" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,supabase&theme=light" alt="Stack" />
 </p>
----
 
-<div align="center">
-
-<sub>Built by <b>Bhikan Deshmukh</b> — AI agents · e-commerce automation · dashboards · apps</sub>
-
-<br/><br/>
-
-<a href="mailto:thebhikandeshmukh@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/bhikanbeshmukh/"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
-<a href="https://t.me/bhikan_deshmukh"><img src="https://img.shields.io/badge/Telegram-1e293b?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" /></a>
-<a href="https://github.com/bhikandeshmukh"><img src="https://img.shields.io/badge/GitHub-1e293b?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" /></a>
-
-</div>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="" /></p>
